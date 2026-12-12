@@ -33,6 +33,43 @@ Powered by **Python, OpenCV, and Google MediaPipe**, the system tracks 21 hand l
 - **Week 4 — Polish & Demo:** Improve tracking stability, add a clean HUD displaying the active gesture and tracking status, tune sensitivity, and test under different lighting conditions.
   - *Milestone:* A polished gesture controller ready for demonstration.
 
+# Implementation Plan – Webcam Gesture-Based 3D/Desktop Controller
+
+## Proposed Approach
+
+I plan to develop a real-time webcam-based gesture controller using Python, OpenCV, and MediaPipe. The project will detect hand movements, recognize predefined gestures, and translate them into interactive commands.
+
+## Development Phases
+
+### Phase 1 – Webcam and Hand Tracking
+- Set up Python, OpenCV, and MediaPipe.
+- Access the webcam and detect hands in real time.
+- Track and visualize all 21 hand landmarks.
+
+### Phase 2 – Gesture Recognition
+- Implement gesture recognition using landmark positions, distances, and angles.
+- Start with Pinch, Open Palm, Fist, and Peace Sign.
+- Add basic smoothing to improve detection stability.
+
+### Phase 3 – 3D Object Interaction
+- Create a simple interactive 3D environment.
+- Implement gesture-based grabbing, moving, rotating, and scaling of objects.
+- Map hand coordinates to the virtual environment.
+
+### Phase 4 – Robotics Extension and Finalisation
+- Explore controlling a virtual robotic arm using recognized gestures.
+- Test gesture accuracy under different lighting conditions.
+- Improve the interface and prepare a demonstration.
+
+## Proposed Tech Stack
+
+- **Language:** Python
+- **Computer Vision:** OpenCV
+- **Hand Tracking:** Google MediaPipe
+- **Calculations:** NumPy
+- **3D Interaction:** Three.js or PyBullet
+- **Optional Desktop Control:** PyAutoGUI
+
 ## How to Get Started & Contribute
 
 1. **Fork** this repository to your own GitHub account.
